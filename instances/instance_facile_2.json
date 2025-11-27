@@ -1,0 +1,261 @@
+{
+    "general": {
+        "level": "facile",
+        "generated_on": "2025-11-27",
+        "seed": 44,
+        "zone": {
+            "length": 100.0,
+            "width": 100.0
+        }
+    },
+    "garages": {
+        "number": 3,
+        "entities": [
+            {
+                "id": "garage_1",
+                "position": [
+                    52,
+                    66
+                ]
+            },
+            {
+                "id": "garage_2",
+                "position": [
+                    69,
+                    89
+                ]
+            },
+            {
+                "id": "garage_3",
+                "position": [
+                    14,
+                    22
+                ]
+            }
+        ]
+    },
+    "depots": {
+        "number": 2,
+        "entities": [
+            {
+                "id": "depot_1",
+                "position": [
+                    48,
+                    28
+                ],
+                "stocks": {
+                    "essence": 11411,
+                    "gasoil": 10790
+                }
+            },
+            {
+                "id": "depot_2",
+                "position": [
+                    37,
+                    3
+                ],
+                "stocks": {
+                    "essence": 1496,
+                    "gasoil": 929
+                }
+            }
+        ]
+    },
+    "stations": {
+        "number": 5,
+        "entities": [
+            {
+                "id": "station_1",
+                "position": [
+                    20,
+                    99
+                ],
+                "demands": {
+                    "essence": 2164,
+                    "gasoil": 0
+                }
+            },
+            {
+                "id": "station_2",
+                "position": [
+                    75,
+                    51
+                ],
+                "demands": {
+                    "essence": 1620,
+                    "gasoil": 1775
+                }
+            },
+            {
+                "id": "station_3",
+                "position": [
+                    43,
+                    36
+                ],
+                "demands": {
+                    "essence": 2372,
+                    "gasoil": 1150
+                }
+            },
+            {
+                "id": "station_4",
+                "position": [
+                    12,
+                    34
+                ],
+                "demands": {
+                    "essence": 1229,
+                    "gasoil": 2205
+                }
+            },
+            {
+                "id": "station_5",
+                "position": [
+                    37,
+                    4
+                ],
+                "demands": {
+                    "essence": 1220,
+                    "gasoil": 2683
+                }
+            }
+        ]
+    },
+    "trucks": {
+        "number": 4,
+        "entities": [
+            {
+                "id": "truck_1",
+                "start_garage": "garage_2",
+                "capacity": 5784
+            },
+            {
+                "id": "truck_2",
+                "start_garage": "garage_1",
+                "capacity": 8900
+            },
+            {
+                "id": "truck_3",
+                "start_garage": "garage_1",
+                "capacity": 6544
+            },
+            {
+                "id": "truck_4",
+                "start_garage": "garage_3",
+                "capacity": 7116
+            }
+        ]
+    },
+    "distances": {
+        "garage_1": {
+            "garage_2": 40,
+            "garage_3": 82,
+            "depot_1": 42,
+            "depot_2": 78,
+            "station_1": 65,
+            "station_2": 38,
+            "station_3": 39,
+            "station_4": 72,
+            "station_5": 77
+        },
+        "garage_2": {
+            "garage_1": 40,
+            "garage_3": 122,
+            "depot_1": 82,
+            "depot_2": 118,
+            "station_1": 59,
+            "station_2": 44,
+            "station_3": 79,
+            "station_4": 112,
+            "station_5": 117
+        },
+        "garage_3": {
+            "garage_1": 82,
+            "garage_2": 122,
+            "depot_1": 40,
+            "depot_2": 42,
+            "station_1": 83,
+            "station_2": 90,
+            "station_3": 43,
+            "station_4": 14,
+            "station_5": 41
+        },
+        "depot_1": {
+            "garage_1": 42,
+            "garage_2": 82,
+            "garage_3": 40,
+            "depot_2": 36,
+            "station_1": 99,
+            "station_2": 50,
+            "station_3": 13,
+            "station_4": 42,
+            "station_5": 35
+        },
+        "depot_2": {
+            "garage_1": 78,
+            "garage_2": 118,
+            "garage_3": 42,
+            "depot_1": 36,
+            "station_1": 113,
+            "station_2": 86,
+            "station_3": 39,
+            "station_4": 56,
+            "station_5": 1
+        },
+        "station_1": {
+            "garage_1": 65,
+            "garage_2": 59,
+            "garage_3": 83,
+            "depot_1": 99,
+            "depot_2": 113,
+            "station_2": 103,
+            "station_3": 86,
+            "station_4": 73,
+            "station_5": 112
+        },
+        "station_2": {
+            "garage_1": 38,
+            "garage_2": 44,
+            "garage_3": 90,
+            "depot_1": 50,
+            "depot_2": 86,
+            "station_1": 103,
+            "station_3": 47,
+            "station_4": 80,
+            "station_5": 85
+        },
+        "station_3": {
+            "garage_1": 39,
+            "garage_2": 79,
+            "garage_3": 43,
+            "depot_1": 13,
+            "depot_2": 39,
+            "station_1": 86,
+            "station_2": 47,
+            "station_4": 33,
+            "station_5": 38
+        },
+        "station_4": {
+            "garage_1": 72,
+            "garage_2": 112,
+            "garage_3": 14,
+            "depot_1": 42,
+            "depot_2": 56,
+            "station_1": 73,
+            "station_2": 80,
+            "station_3": 33,
+            "station_5": 55
+        },
+        "station_5": {
+            "garage_1": 77,
+            "garage_2": 117,
+            "garage_3": 41,
+            "depot_1": 35,
+            "depot_2": 1,
+            "station_1": 112,
+            "station_2": 85,
+            "station_3": 38,
+            "station_4": 55
+        }
+    }
+}
